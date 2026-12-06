@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.venv/
+venv/
+__pycache__/
+dist/
+.env
+.env.*
+.cursor/
+*.bak
+*.bak-*
+*.lnk
